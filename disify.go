@@ -13,7 +13,7 @@ import (
 )
 
 // Version is the release version of this module; its tag is sdk-go-v<Version>.
-const Version = "1.0.0"
+const Version = "1.0.1"
 
 const (
 	// DefaultBaseURL is the production API.

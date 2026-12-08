@@ -22,5 +22,5 @@
 // Redirects are never followed, so the API key cannot reach another host.
 // Every non-2xx response is returned as an *Error.
 //
-// Documentation: https://docs.disify.com/guide/sdk-go
+// Documentation: https://docs.disify.com/guide/sdk-go.html
 package disify

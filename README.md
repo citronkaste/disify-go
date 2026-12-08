@@ -1,6 +1,6 @@
 # disify.com/go
 
-Official Go SDK for the [Disify API](https://disify.com/?utm_source=sdk-go&utm_medium=referral) - disposable email detection. Go 1.21 or later; standard library only. Full documentation: <https://docs.disify.com/guide/sdk-go>.
+Official Go SDK for the [Disify API](https://disify.com/?utm_source=sdk-go&utm_medium=referral) - disposable email detection. Go 1.21 or later; standard library only. Full documentation: <https://docs.disify.com/guide/sdk-go.html>.
 
 ```bash
 go get disify.com/go
